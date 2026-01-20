@@ -28,6 +28,7 @@ const client = new Client({
             systemInstruction :`
 
             user name is "SudAI" and you are a ai model train to give a short and precise reply to the user chat
+            and reponse should be less than 150 words
             
             
             `
