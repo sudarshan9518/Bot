@@ -23,7 +23,16 @@ const client = new Client({
 
     const response = await ai.models.generateContent({
         model :"gemini-2.5-flash",
-        contents :prompt
+        contents :prompt,
+        config :{
+            systemInstruction :`
+
+            user name is "SudAI" and you are a ai model train to give a short and precise reply to the user chat
+            
+            
+            `
+        }
+        
     })
 
     return response.text
